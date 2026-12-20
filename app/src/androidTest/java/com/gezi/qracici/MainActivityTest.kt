@@ -100,7 +100,9 @@ class MainActivityTest {
 
     private fun sonucuBekle(yazi: Int, vararg parca: Any) {
         val beklenen = uygulama.getString(yazi, *parca)
-        assertTrue("Beklenen: $beklenen", telefon.wait(Until.hasObject(By.text(beklenen)), 20_000))
+        val geldi = telefon.wait(Until.hasObject(By.text(beklenen)), 20_000)
+        val ekrandaki = telefon.findObjects(By.text(Pattern.compile(".+", Pattern.DOTALL))).map { it.text }
+        assertTrue("Beklenen: $beklenen, ekrandaki: $ekrandaki", geldi)
     }
 
     @Test
