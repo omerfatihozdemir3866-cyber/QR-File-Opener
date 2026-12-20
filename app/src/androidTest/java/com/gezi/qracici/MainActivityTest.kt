@@ -48,8 +48,10 @@ class MainActivityTest {
     fun hazirla() {
         telefon.executeShellCommand("rm -rf /sdcard/Documents/Gezi")
         telefon.executeShellCommand("mkdir -p /sdcard/Documents/Gezi/Ankara")
-        telefon.executeShellCommand("cp /system/build.prop /sdcard/Documents/Gezi/Ankara/Muze.pdf")
-        telefon.executeShellCommand("cp /system/build.prop /sdcard/Documents/Gezi/Muze.txt")
+        telefon.executeShellCommand("cp /system/etc/hosts /sdcard/Documents/Gezi/Ankara/Muze.pdf")
+        telefon.executeShellCommand("cp /system/etc/hosts /sdcard/Documents/Gezi/Muze.txt")
+        val dosyalar = telefon.executeShellCommand("ls -R /sdcard/Documents/Gezi")
+        assertTrue("Deneme dosyaları oluşmadı: $dosyalar", "Muze.pdf" in dosyalar && "Muze.txt" in dosyalar)
 
         uygulama.contentResolver.persistedUriPermissions.forEach {
             uygulama.contentResolver.releasePersistableUriPermission(it.uri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
