@@ -34,6 +34,7 @@
             android:layout_height="wrap_content"
             android:minHeight="56dp"
             android:text="@string/qr_tara"
+            android:textAllCaps="false"
             android:textSize="16sp" />
 
         <TextView
@@ -55,6 +56,7 @@
             android:layout_marginTop="8dp"
             android:minHeight="56dp"
             android:text="@string/baglantiyi_ac"
+            android:textAllCaps="false"
             android:textSize="16sp"
             android:visibility="gone" />
 
@@ -73,6 +75,7 @@
             android:layout_height="wrap_content"
             android:minHeight="56dp"
             android:text="@string/klasor_sec"
+            android:textAllCaps="false"
             android:textSize="16sp" />
 
         <Button
@@ -82,6 +85,7 @@
             android:layout_height="wrap_content"
             android:minHeight="56dp"
             android:text="@string/pdf_sec"
+            android:textAllCaps="false"
             android:textSize="16sp" />
 
     </LinearLayout>

@@ -28,6 +28,7 @@ import androidx.test.uiautomator.Until
 import com.journeyapps.barcodescanner.CaptureActivity
 import java.util.regex.Pattern
 import org.hamcrest.CoreMatchers.allOf
+import org.hamcrest.CoreMatchers.endsWith
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
@@ -153,8 +154,8 @@ class MainActivityTest {
         // Uygulama kapanıp açılınca klasör hatırlanır, yeniden sorulmaz.
         ekran.close()
         ekran = ActivityScenario.launch(MainActivity::class.java)
-        onView(withId(R.id.folderText))
-            .check(matches(withText(uygulama.getString(R.string.klasor_secili, "Documents/Gezi"))))
+        // Android 10 aynı klasöre "Gezi", yenileri "Documents/Gezi" der.
+        onView(withId(R.id.folderText)).check(matches(withText(endsWith("Gezi"))))
         qrOkut("olmayan.pdf")
         sonucuBekle(R.string.bulunamadi, "olmayan.pdf")
     }
