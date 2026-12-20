@@ -1,4 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">QR File Opener</string>
+    <string name="alt_baslik">QR tara, dosyayı aç</string>
+
+    <string name="qr_tara">QR tara</string>
+    <string name="klasor_sec">PDF klasörünü seç</string>
+    <string name="pdf_sec">PDF\'i elle seç</string>
+    <string name="baglantiyi_ac">Bağlantıyı aç</string>
+
+    <string name="klasor_yok">Klasör seçilmedi.</string>
+    <string name="klasor_secili">Klasör: %1$s</string>
+
+    <string name="henuz_taranmadi">Henüz QR taranmadı.</string>
+    <string name="tarama_istemi">QR kodunu kameraya gösterin</string>
+    <string name="tarama_iptal">Tarama iptal edildi.</string>
+    <string name="baglanti_bulundu">QR kodunda bir bağlantı var:\n%1$s</string>
+    <string name="duz_metin">QR kodunda dosya adı yok. İçindeki yazı:\n%1$s</string>
+    <string name="once_klasor">Aranan dosya: %1$s\nÖnce PDF\'lerin olduğu klasörü seçin.</string>
+    <string name="araniyor">Aranıyor: %1$s</string>
+    <string name="acildi">Dosya bulundu: %1$s</string>
+    <string name="bulunamadi">Seçili klasörde bulunamadı: %1$s</string>
+    <string name="klasor_okunamadi">Klasör okunamadı. Klasörü yeniden seçin.</string>
+    <string name="birden_fazla">Hangisi açılsın?</string>
+    <string name="pdf_uygulamasi">PDF\'i hangi uygulama açsın?</string>
+    <string name="uygulama_yok">Bunu açabilecek bir uygulama yok.</string>
 </resources>
