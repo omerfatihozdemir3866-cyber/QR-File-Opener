@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- QR kodunun üç köşesi -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M32,32h18v18h-18z M36,36h10v10h-10z M58,32h18v18h-18z M62,36h10v10h-10z M32,58h18v18h-18z M36,62h10v10h-10z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,39h4v4h-4z M65,39h4v4h-4z M39,65h4v4h-4z" />
+    <!-- Açılan dosya -->
+    <path
+        android:fillColor="#F2B233"
+        android:pathData="M58,58h11l7,7v11h-18z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,58l7,7h-7z" />
+</vector>
