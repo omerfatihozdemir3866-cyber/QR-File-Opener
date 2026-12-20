@@ -24,3 +24,7 @@ Kendiniz derlemek için Android Studio ile açın ya da:
 ```
 ./gradlew assembleDebug
 ```
+
+## Lisans
+
+[MIT](LICENSE) © 2026 [omerfatihozdemir3866-cyber](https://github.com/omerfatihozdemir3866-cyber)
